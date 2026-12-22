@@ -1,0 +1,7 @@
+{
+  "feature_configuration": "handcrafted",
+  "input_dimensions": 108,
+  "model_type": "PneumoSenseMLP",
+  "output": "binary_probability",
+  "threshold": 0.4686625599861145
+}

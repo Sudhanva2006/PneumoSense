@@ -1,0 +1,18 @@
+{
+  "project_root": "C:\\Users\\DELL\\Downloads\\PneumoSense\\PneumoSense",
+  "total_audio_files": 173,
+  "class_counts": {
+    "pneumonia": 82,
+    "non_pneumonia": 91
+  },
+  "extension_counts": {
+    ".mp3": 173
+  },
+  "duplicate_recordings": 0,
+  "corrupted_or_unknown_mp3_headers": 0,
+  "subject_wise_ids_available": true,
+  "limitations": [
+    "Duration and sampling rate require audio decoding and were not fabricated.",
+    "MP3 header checks do not prove that every file decodes successfully."
+  ]
+}

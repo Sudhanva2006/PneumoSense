@@ -1,0 +1,1 @@
+"""PneumoSense Streamlit application package."""

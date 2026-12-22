@@ -1,0 +1,7 @@
+{
+  "status": "completed",
+  "experiments_run": 645,
+  "metrics_generated": true,
+  "calibrated_threshold": 0.4686625599861145,
+  "best_feature_configuration": "handcrafted"
+}

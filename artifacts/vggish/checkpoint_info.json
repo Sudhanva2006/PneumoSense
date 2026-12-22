@@ -1,0 +1,6 @@
+{
+  "source": "torchvggish port of TensorFlow VGGish weights",
+  "repository": "harritaylor/torchvggish",
+  "embedding_dimensions": 128,
+  "sample_rate_hz": 16000
+}

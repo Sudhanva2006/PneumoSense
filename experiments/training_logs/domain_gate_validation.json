@@ -1,0 +1,155 @@
+{
+  "synthetic_adult_tube_validation": {
+    "n_samples": 5,
+    "detected_as_adult": 5,
+    "detection_rate_pct": 100.0,
+    "cases": [
+      {
+        "true_f0_hz": 115.0,
+        "true_vtl_cm": 17.5,
+        "measured_f0_hz": 115.1,
+        "measured_vtl_cm": 17.58,
+        "formants_hz": [
+          579.0,
+          1507.4,
+          2462.9
+        ],
+        "status": "ADULT_PROFILE"
+      },
+      {
+        "true_f0_hz": 125.0,
+        "true_vtl_cm": 16.8,
+        "measured_f0_hz": 125.0,
+        "measured_vtl_cm": 16.77,
+        "formants_hz": [
+          586.4,
+          1570.6,
+          2593.1
+        ],
+        "status": "ADULT_PROFILE"
+      },
+      {
+        "true_f0_hz": 132.0,
+        "true_vtl_cm": 16.5,
+        "measured_f0_hz": 132.2,
+        "measured_vtl_cm": 16.64,
+        "formants_hz": [
+          609.0,
+          1588.4,
+          2606.0
+        ],
+        "status": "ADULT_PROFILE"
+      },
+      {
+        "true_f0_hz": 140.0,
+        "true_vtl_cm": 16.0,
+        "measured_f0_hz": 140.4,
+        "measured_vtl_cm": 15.98,
+        "formants_hz": [
+          600.5,
+          1651.8,
+          2722.7
+        ],
+        "status": "ADULT_PROFILE"
+      },
+      {
+        "true_f0_hz": 148.0,
+        "true_vtl_cm": 15.6,
+        "measured_f0_hz": 148.1,
+        "measured_vtl_cm": 15.6,
+        "formants_hz": [
+          621.7,
+          1680.7,
+          2794.6
+        ],
+        "status": "ADULT_PROFILE"
+      }
+    ]
+  },
+  "synthetic_pediatric_tube_validation": {
+    "n_samples": 5,
+    "detected_as_pediatric": 5,
+    "detection_rate_pct": 100.0,
+    "cases": [
+      {
+        "true_f0_hz": 285.0,
+        "true_vtl_cm": 11.4,
+        "measured_f0_hz": 285.7,
+        "measured_vtl_cm": 11.51,
+        "formants_hz": [
+          805.2,
+          2285.3,
+          3791.0
+        ],
+        "status": "PEDIATRIC_PROFILE"
+      },
+      {
+        "true_f0_hz": 305.0,
+        "true_vtl_cm": 10.8,
+        "measured_f0_hz": 307.7,
+        "measured_vtl_cm": 10.85,
+        "formants_hz": [
+          896.5,
+          2469.2,
+          3982.0
+        ],
+        "status": "PEDIATRIC_PROFILE"
+      },
+      {
+        "true_f0_hz": 325.0,
+        "true_vtl_cm": 10.5,
+        "measured_f0_hz": 326.5,
+        "measured_vtl_cm": 10.56,
+        "formants_hz": [
+          882.9,
+          2582.5,
+          4075.3
+        ],
+        "status": "PEDIATRIC_PROFILE"
+      },
+      {
+        "true_f0_hz": 350.0,
+        "true_vtl_cm": 10.0,
+        "measured_f0_hz": 347.8,
+        "measured_vtl_cm": 10.24,
+        "formants_hz": [
+          911.0,
+          2667.9,
+          4198.8
+        ],
+        "status": "PEDIATRIC_PROFILE"
+      },
+      {
+        "true_f0_hz": 375.0,
+        "true_vtl_cm": 9.6,
+        "measured_f0_hz": 372.1,
+        "measured_vtl_cm": 9.88,
+        "formants_hz": [
+          952.9,
+          2762.6,
+          4351.2
+        ],
+        "status": "PEDIATRIC_PROFILE"
+      }
+    ]
+  },
+  "real_pediatric_cohort_validation": {
+    "n_total": 173,
+    "status_counts": {
+      "PEDIATRIC_PROFILE": 150,
+      "BORDERLINE_AMBIGUOUS": 3,
+      "ADULT_PROFILE": 20
+    },
+    "pediatric_rate_pct": 86.7,
+    "borderline_rate_pct": 1.7,
+    "adult_false_gate_pct": 11.6,
+    "pneumonia_pediatric_pct": 87.8,
+    "bronchitis_pediatric_pct": 85.7,
+    "median_f0_hz": 397.8,
+    "median_vtl_cm": 10.69,
+    "median_mahalanobis_d": 8.709,
+    "p95_mahalanobis_d": 11.267,
+    "p98_mahalanobis_d": 12.026
+  },
+  "validation_note": "Synthetic vocal-tract signals use quarter-wave tube acoustics (F_n=(2n-1)c/4L, c=350 m/s) for domain-gate physics verification only; no synthetic audio is used for pneumonia classifier training."
+}

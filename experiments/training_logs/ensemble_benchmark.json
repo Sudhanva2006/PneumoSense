@@ -1,0 +1,17 @@
+{
+  "ensemble_architecture": "Weighted Soft-Vote (RBF-SVM + ExtraTrees + RandomForest + PyTorch MLP [64,32])",
+  "weights": {
+    "svc": 3.0,
+    "et": 3.0,
+    "rf": 1.0,
+    "mlp": 1.0
+  },
+  "subjects_total": 173,
+  "mean_fold_roc_auc": 0.6906,
+  "oof_roc_auc": 0.6725,
+  "oof_calibrated_threshold": 0.4785,
+  "oof_accuracy": 0.6532,
+  "oof_sensitivity": 0.6585,
+  "oof_specificity": 0.6484,
+  "oof_f1_score": 0.6429
+}

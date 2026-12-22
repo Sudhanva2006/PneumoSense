@@ -1,0 +1,53 @@
+subject_id,filename,label,true_label,binary_label,case_path,audio_url,predicted_probability,predicted_label,predicted_class,correct
+P1,P1.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P1.mp3,/api/audio/pneumonia/P1.mp3,0.3815,0,Non-Pneumonia / Bronchitis,False
+P2,P2.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P2.mp3,/api/audio/pneumonia/P2.mp3,0.449,1,Pneumonia Risk Detected,True
+P3,P3.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P3.mp3,/api/audio/pneumonia/P3.mp3,0.2537,0,Non-Pneumonia / Bronchitis,False
+P4,P4.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P4.mp3,/api/audio/pneumonia/P4.mp3,0.2528,0,Non-Pneumonia / Bronchitis,False
+P13,P13.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P13.mp3,/api/audio/pneumonia/P13.mp3,0.5358,1,Pneumonia Risk Detected,True
+P15,P15.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P15.mp3,/api/audio/pneumonia/P15.mp3,0.3868,0,Non-Pneumonia / Bronchitis,False
+P16,P16.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P16.mp3,/api/audio/pneumonia/P16.mp3,0.428,1,Pneumonia Risk Detected,True
+P19,P19.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P19.mp3,/api/audio/pneumonia/P19.mp3,0.7018,1,Pneumonia Risk Detected,True
+P29,P29.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P29.mp3,/api/audio/pneumonia/P29.mp3,0.5565,1,Pneumonia Risk Detected,True
+P30,P30.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P30.mp3,/api/audio/pneumonia/P30.mp3,0.401,0,Non-Pneumonia / Bronchitis,False
+P33,P33.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P33.mp3,/api/audio/pneumonia/P33.mp3,0.4903,1,Pneumonia Risk Detected,True
+P34,P34.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P34.mp3,/api/audio/pneumonia/P34.mp3,0.3264,0,Non-Pneumonia / Bronchitis,False
+P39,P39.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P39.mp3,/api/audio/pneumonia/P39.mp3,0.4366,1,Pneumonia Risk Detected,True
+P40,P40.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P40.mp3,/api/audio/pneumonia/P40.mp3,0.3187,0,Non-Pneumonia / Bronchitis,False
+P42,P42.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P42.mp3,/api/audio/pneumonia/P42.mp3,0.5623,1,Pneumonia Risk Detected,True
+P45,P45.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P45.mp3,/api/audio/pneumonia/P45.mp3,0.5666,1,Pneumonia Risk Detected,True
+P46,P46.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P46.mp3,/api/audio/pneumonia/P46.mp3,0.3309,0,Non-Pneumonia / Bronchitis,False
+P49,P49.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P49.mp3,/api/audio/pneumonia/P49.mp3,0.5768,1,Pneumonia Risk Detected,True
+P52,P52.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P52.mp3,/api/audio/pneumonia/P52.mp3,0.6818,1,Pneumonia Risk Detected,True
+P65,P65.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P65.mp3,/api/audio/pneumonia/P65.mp3,0.7874,1,Pneumonia Risk Detected,True
+P66,P66.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P66.mp3,/api/audio/pneumonia/P66.mp3,0.4403,1,Pneumonia Risk Detected,True
+P77,P77.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P77.mp3,/api/audio/pneumonia/P77.mp3,0.6887,1,Pneumonia Risk Detected,True
+P78,P78.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P78.mp3,/api/audio/pneumonia/P78.mp3,0.5707,1,Pneumonia Risk Detected,True
+P79,P79.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P79.mp3,/api/audio/pneumonia/P79.mp3,0.8372,1,Pneumonia Risk Detected,True
+P82,P82.mp3,pneumonia,Pneumonia,1,dataset/pneumonia/P82.mp3,/api/audio/pneumonia/P82.mp3,0.4292,1,Pneumonia Risk Detected,True
+B10,B10.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B10.mp3,/api/audio/non_pneumonia/B10.mp3,0.3083,0,Non-Pneumonia / Bronchitis,True
+B11,B11.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B11.mp3,/api/audio/non_pneumonia/B11.mp3,0.3229,0,Non-Pneumonia / Bronchitis,True
+B22,B22.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B22.mp3,/api/audio/non_pneumonia/B22.mp3,0.3649,0,Non-Pneumonia / Bronchitis,True
+B28,B28.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B28.mp3,/api/audio/non_pneumonia/B28.mp3,0.2673,0,Non-Pneumonia / Bronchitis,True
+B29,B29.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B29.mp3,/api/audio/non_pneumonia/B29.mp3,0.3529,0,Non-Pneumonia / Bronchitis,True
+B30,B30.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B30.mp3,/api/audio/non_pneumonia/B30.mp3,0.2664,0,Non-Pneumonia / Bronchitis,True
+B36,B36.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B36.mp3,/api/audio/non_pneumonia/B36.mp3,0.3427,0,Non-Pneumonia / Bronchitis,True
+B39,B39.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B39.mp3,/api/audio/non_pneumonia/B39.mp3,0.4763,1,Pneumonia Risk Detected,False
+B43,B43.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B43.mp3,/api/audio/non_pneumonia/B43.mp3,0.3845,0,Non-Pneumonia / Bronchitis,True
+B47,B47.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B47.mp3,/api/audio/non_pneumonia/B47.mp3,0.3733,0,Non-Pneumonia / Bronchitis,True
+B53,B53.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B53.mp3,/api/audio/non_pneumonia/B53.mp3,0.4098,0,Non-Pneumonia / Bronchitis,True
+B56,B56.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B56.mp3,/api/audio/non_pneumonia/B56.mp3,0.3186,0,Non-Pneumonia / Bronchitis,True
+B57,B57.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B57.mp3,/api/audio/non_pneumonia/B57.mp3,0.6064,1,Pneumonia Risk Detected,False
+B61,B61.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B61.mp3,/api/audio/non_pneumonia/B61.mp3,0.2518,0,Non-Pneumonia / Bronchitis,True
+B62,B62.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B62.mp3,/api/audio/non_pneumonia/B62.mp3,0.2777,0,Non-Pneumonia / Bronchitis,True
+B63,B63.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B63.mp3,/api/audio/non_pneumonia/B63.mp3,0.3184,0,Non-Pneumonia / Bronchitis,True
+B64,B64.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B64.mp3,/api/audio/non_pneumonia/B64.mp3,0.3351,0,Non-Pneumonia / Bronchitis,True
+B67,B67.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B67.mp3,/api/audio/non_pneumonia/B67.mp3,0.3769,0,Non-Pneumonia / Bronchitis,True
+B74,B74.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B74.mp3,/api/audio/non_pneumonia/B74.mp3,0.4379,1,Pneumonia Risk Detected,False
+B76,B76.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B76.mp3,/api/audio/non_pneumonia/B76.mp3,0.3953,0,Non-Pneumonia / Bronchitis,True
+B77,B77.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B77.mp3,/api/audio/non_pneumonia/B77.mp3,0.4184,0,Non-Pneumonia / Bronchitis,True
+B80,B80.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B80.mp3,/api/audio/non_pneumonia/B80.mp3,0.3879,0,Non-Pneumonia / Bronchitis,True
+B82,B82.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B82.mp3,/api/audio/non_pneumonia/B82.mp3,0.3465,0,Non-Pneumonia / Bronchitis,True
+B84,B84.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B84.mp3,/api/audio/non_pneumonia/B84.mp3,0.7363,1,Pneumonia Risk Detected,False
+B86,B86.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B86.mp3,/api/audio/non_pneumonia/B86.mp3,0.493,1,Pneumonia Risk Detected,False
+B88,B88.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B88.mp3,/api/audio/non_pneumonia/B88.mp3,0.6248,1,Pneumonia Risk Detected,False
+B90,B90.mp3,non_pneumonia,Non-Pneumonia / Bronchitis,0,dataset/non_pneumonia/B90.mp3,/api/audio/non_pneumonia/B90.mp3,0.5783,1,Pneumonia Risk Detected,False
